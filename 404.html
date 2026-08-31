@@ -5,28 +5,25 @@
     <link rel="icon" type="image/x-icon" href="/assets/favicon.png">
     <meta name="author" content="lem0nmel0n">
     <style>
-      img{
+      .side img{
       margin: 0px; 
       transform: translate(0px,-30px);
       max-width: 300px;
     }
     
       body {
+        display: flex;
+        flex-direction: column;
+        min-height: calc(100vh - 10px);
         background: #121212;
         color: #ffc12f;
         font-family: pixel;
         font-size: calc(16px + 0.5vw);
-        text-align: left;
-        margin: 30px;
         padding: 0;
       }
-      .main{flex: 1 1 40%}
-      .side{justify-content:center}
-
-      h1, h2 {
-        text-align: left;
-      }
-
+      .main{text-align: right; flex: 50%}
+      .side{justify-content:center; flex: 50%}
+      h1 {text-align: center;}
       a {
         display: inline-block;
         color: #ffc12f;
@@ -39,6 +36,7 @@
       header {
         margin-top: 40px;
       }
+
       
     </style>
   </head>
@@ -65,13 +63,13 @@
       <img src="/assets/bike.png" alt="random bike and not portal" width="100%" height="100%"> 
     </div>
   </div>
+  <br>
     
-  
-    
-  
-
-
-
+ <div class="something">
+  <a href="https://lem0nmel0n.github.io">
+  <img src="assets/lmrkde.png" loading="lazy" alt="a logo :D" width="124px" height="60px"> </a>
+  </div>
+ <footer class="footer">&nbsp;by lem0nmel0n | powered by bugs, lemons, and ctrl+z</footer>
 
 
 </body></html>
