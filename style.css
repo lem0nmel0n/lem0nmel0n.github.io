@@ -4,7 +4,7 @@
   font-display: swap;}
 
 .grid{display: grid;
-  grid-template-columns: repeat(auto-fill,minmax(280px, 1fr) );
+  grid-template-columns: repeat(auto-fill,minmax(270px, 40px) );
   grid-template-rows: 1fr 1fr;
   gap: 10px;}
 
@@ -25,14 +25,19 @@ li a {color: #ffc12f;
   display: flex;
   flex-wrap: nowrap;
   align-items: flex-start; 
+  flex: 1;
 }
-
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 10px);
+}
 .side {flex: 20%; background: #121212; padding: 0px 20px; margin: 1em;}
 .main {flex: 80%; background: #121212; padding: 0px 20px;}
 
 .main p{margin: 1em 0;}
 
-.footer{ position: absolute; left: 10px;}
+.footer{padding: 15px 10px; left: 10px;}
 
 @media screen and (max-width: 900px) {
   li a{float: left;padding: 0px 12px;}
@@ -41,3 +46,4 @@ li a {color: #ffc12f;
   .side{text-align:center; width: 100%;}
   ul {padding: 0px 20px;display: flex; justify-content:center;}
 }
+
